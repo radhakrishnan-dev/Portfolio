@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radhakrishnan's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Lora&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="nav-left">
+        <a href="#">
+            <img src="images/logo.png" alt="My Logo" class="logo-img">
+        </a>
+    </div>
+    <div class="nav-right">
+        <ul class="nav-links">
+            <li><a href="#intro">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Softwares</a></li>
+            <li><a href="#designs">My Designs</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="resume/resume.pdf" download class="cta-button nav-cta">📄 Download CV</a>
+    </div>
+    <button class="hamburger" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+    </button>
+</nav>
+
+  <header class="intro-section">
+    <div class="intro-container">
+      <div class="intro-photo" id="profile-photo" data-aos="fade-right">
+        <img src="images/radha.jpg" alt="Radhakrishnan Photo">
+      </div>
+      <div class="intro-text" data-aos="fade-left">
+        <h2 class="subheading">Welcome to My Portfolio!</h2>
+        <h1 class="main-heading">Hi, I'm <span class="highlight">Radhakrishnan</span></h1>
+        <h3 class="dynamic-text"><span id="typing-text"></span><span class="cursor">|</span></h3>
+        <p class="intro-paragraph">
+          I specialize in crafting beautiful, functional designs — from Instagram edits to websites. 
+          With 1000+ handmade gift orders and growing tech skills, I bring art and code together.
+        </p>
+        <a href="#contact" class="cta-button">Let's Work Together</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="section-divider"></div>
+
+  <section id="about" class="about-section">
+    <h2 class="section-title" data-aos="fade-up">About & Education</h2>
+    <div class="about-education-container">
+      <div class="box-wrapper" data-aos="zoom-in">
+        <div class="icon-circle">
+          <img src="icons/about.png" alt="About Icon">
+        </div>
+        <div class="about-box box-card">
+          <h3>About Me</h3>
+          <p>
+            I am <strong class="highlight">Radhakrishnan</strong>, a passionate graphic designer and web developer running <strong>Krishzz Craftz</strong>.
+            I’ve completed <strong>1000+ custom orders</strong> and built websites, edited content, and helped brands grow digitally.
+          </p>
+        </div>
+      </div>
+      <div class="box-wrapper" data-aos="zoom-in" data-aos-delay="200">
+        <div class="icon-circle">
+          <img src="icons/educational.png" alt="Education Icon">
+        </div>
+        <div class="education-box box-card">
+          <h3>Educational Qualification</h3>
+          <ul>
+            <li><strong class="highlight">B.Sc. Computer Science</strong> – 2022–2025</li>
+            <li><strong>HSC</strong> – 2021-22</li>
+            <li><strong>SSLC</strong> – 2019-20</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section">
+    <h2 class="section-title" data-aos="fade-up">Softwares</h2>
+    <div class="skills-grid">
+      <div class="skill-card" data-aos="fade-up">
+        <img src="icons/photoshop.png" alt="Photoshop">
+        <h3>Photoshop</h3>
+        <div class="progress-bar"><div class="progress" data-value="70%">70%</div></div>
+      </div>
+      <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+        <img src="icons/aftereffects.png" alt="Illustrator">
+        <h3>Illustrator</h3>
+        <div class="progress-bar"><div class="progress" data-value="70%">70%</div></div>
+      </div>
+      <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+        <img src="icons/html.png" alt="HTML">
+        <h3>HTML</h3>
+        <div class="progress-bar"><div class="progress" data-value="70%">70%</div></div>
+      </div>
+      <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+        <img src="icons/excel.png" alt="Excel">
+        <h3>Excel</h3>
+        <div class="progress-bar"><div class="progress" data-value="70%">70%</div></div>
+      </div>
+      <div class="skill-card" data-aos="fade-up" data-aos-delay="400">
+        <img src="icons/words.png" alt="Words">
+        <h3>Words</h3>
+        <div class="progress-bar"><div class="progress" data-value="70%">70%</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="services-section">
+    <h2 class="section-title" data-aos="fade-up">My Services</h2>
+    <div class="services-container">
+      <div class="service-card" data-aos="zoom-in-up">
+        <div class="service-icon">
+          <img src="icons/webdevicon.jpeg" alt="Web Design">
+        </div>
+        <h3>Web Design</h3>
+        <p>Modern, mobile-friendly, and responsive websites to showcase your brand online.</p>
+      </div>
+      <div class="service-card" data-aos="zoom-in-up" data-aos-delay="100">
+        <div class="service-icon">
+          <img src="icons/graphicicon.jpeg" alt="Graphic Design">
+        </div>
+        <h3>Graphic Design</h3>
+        <p>Custom posters, flyers, business cards, and brand visuals with a creative touch.</p>
+      </div>
+      <div class="service-card" data-aos="zoom-in-up" data-aos-delay="200">
+        <div class="service-icon">
+          <img src="icons/uiicon.jpeg" alt="UI/UX Design">
+        </div>
+        <h3>UI/UX Design</h3>
+        <p>User-centered design for apps and websites with simple, smooth, and attractive layouts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects-section">
+    <h2 class="section-title" data-aos="fade-up">My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card" data-aos="flip-up">
+        <img src="images/craft.jpg" alt="Krishzz Craftz Website">
+        <div class="project-details">
+          <h3>Krishzz Craftz</h3>
+          <p>A handmade gift store with full e-commerce features.</p>
+          <a href="https://github.com/yourusername/krishzzcraftz" target="_blank" class="project-link">View Code</a>
+        </div>
+      </div>
+      <div class="project-card" data-aos="flip-up" data-aos-delay="100">
+        <img src="images/tado.jpg" alt="To-Do App">
+        <div class="project-details">
+          <h3>To-Do App</h3>
+          <p>Real-time productivity app using React & Node.js.</p>
+          <a href="#" class="project-link">Live Demo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="designs" class="designs-section">
+    <h2 class="section-title" data-aos="fade-up">My Designs & Edits</h2>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="poster">Poster</button>
+      <button class="filter-btn" data-filter="logo">Logo</button>
+      <button class="filter-btn" data-filter="insta">Instagram</button>
+    </div>
+    <div class="design-grid">
+      <div class="design-card" data-category="poster" data-aos="zoom-in">
+        <a href="images/design1.png" class="glightbox" data-gallery="portfolio">
+          <img src="images/design1.png" alt="Poster Design">
+        </a>
+      </div>
+      <div class="design-card" data-category="logo" data-aos="zoom-in" data-aos-delay="100">
+        <a href="images/design2.png" class="glightbox" data-gallery="portfolio">
+          <img src="images/design2.png" alt="Logo Design">
+        </a>
+      </div>
+      <div class="design-card" data-category="insta" data-aos="zoom-in" data-aos-delay="200">
+        <a href="images/design3.jpg" class="glightbox" data-gallery="portfolio">
+          <img src="images/design3.jpg" alt="Instagram Post">
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+  <h2 class="section-title" data-aos="fade-up">Contact Me</h2>
+  <form action="https://formsubmit.co/mrradhakrishnan2607@gmail.com" method="POST" class="contact-form" data-aos="zoom-in">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+
+    <input type="hidden" name="_next" value="https://your-domain.com/thanks.html">
+    
+    <input type="hidden" name="_subject" value="New Portfolio Inquiry!">
+    
+    <button type="submit" class="cta-button form-button">Send Message</button>
+  </form>
+  <div class="social-bar">
+    <a href="https://www.linkedin.com/in/radhakrishnan-m-478628263" target="_blank" title="LinkedIn" data-aos="fade-up" data-aos-delay="100">
+      <img src="icons/linkedin.png" alt="LinkedIn">
+    </a>
+    <a href="https://www.instagram.com/mr_krishzz_07" target="_blank" title="Instagram" data-aos="fade-up" data-aos-delay="200">
+      <img src="icons/instagram.png" alt="Instagram">
+    </a>
+    <a href="https://github.com/radhakrishnan2607" target="_blank" title="GitHub" data-aos="fade-up" data-aos-delay="300">
+      <img src="icons/github.png" alt="GitHub">
+    </a>
+  </div>
+</section>
+
+  <footer class="footer">
+    <p>&copy; 2025 Radhakrishnan</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
